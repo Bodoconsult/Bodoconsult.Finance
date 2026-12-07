@@ -1,0 +1,29 @@
+<Solution>
+  <Folder Name="/apps/" />
+  <Folder Name="/apps/BodoMoneyTransfer/">
+    <Project Path="apps/BodoMoneyTransfer/BodoMoneyTransfer.Dal/BodoMoneyTransfer.Dal.csproj" />
+    <Project Path="apps/BodoMoneyTransfer/BodoMoneyTransfer/BodoMoneyTransfer.csproj" />
+  </Folder>
+  <Folder Name="/apps/FinanzDbUpdater/">
+    <Project Path="apps/FinanzDbUpdater/FinanzDbUpdater.Bll/FinanzDbUpdater.Bll.csproj" />
+    <Project Path="apps/FinanzDbUpdater/FinanzDbUpdater/FinanzDbUpdater.csproj" />
+  </Folder>
+  <Folder Name="/Projektmappenelemente/">
+    <File Path="Directory.Build.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Bodoconsult.Finance.Payment.Banking/Bodoconsult.Finance.Payment.Banking.csproj" />
+    <Project Path="src/Bodoconsult.Finance.Payment.Base/Bodoconsult.Finance.Payment.Base.csproj" />
+    <Project Path="src/Bodoconsult.Finance.Portfolio/Bodoconsult.Finance.Portfolio.csproj" />
+    <Project Path="src/Bodoconsult.Finance.Quotations/Bodoconsult.Finance.Quotations.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BaseTests/BaseTests.csproj" />
+    <Project Path="tests/Bodoconsult.Finance.Payment.Banking.Test/Bodoconsult.Finance.Payment.Banking.Test.csproj" />
+    <Project Path="tests/Bodoconsult.Finance.Payment.Base.Test/Bodoconsult.Finance.Payment.Base.Test.csproj" />
+    <Project Path="tests/Bodoconsult.Finance.Portfolio.Test/Bodoconsult.Finance.Portfolio.Test.csproj" />
+    <Project Path="tests/Bodoconsult.Finance.Quotations.Test/Bodoconsult.Finance.Quotations.Test.csproj" />
+    <Project Path="tests/BodoMoneyTransfer.Test/BodoMoneyTransfer.Test.csproj" />
+    <Project Path="tests/FinanzDbUpdater.Bll.Test/FinanzDbUpdater.Bll.Test.csproj" />
+  </Folder>
+</Solution>

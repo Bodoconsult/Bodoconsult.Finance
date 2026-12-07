@@ -10,7 +10,6 @@ namespace Bodoconsult.Finance.Payment.Base.Models;
 /// </summary>
 public class AccountStatementFile
 {
-
     /// <summary>
     /// Bankcode (Bankleitzahl, BLZ)
     /// </summary>
@@ -55,7 +54,6 @@ public class AccountStatementFile
     /// Request possible
     /// </summary>
     public bool? RequestPossible { get; set; }
-
 
     /// <summary>
     /// Receipt required

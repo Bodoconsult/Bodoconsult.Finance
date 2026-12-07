@@ -604,8 +604,6 @@ public class HbciBanking : BaseBanking
             receiptRequired = aParam.AcctStatement_Param.ReceiptRequired.Value;
         }
 
-
-
         var aOrder = new AcctStatementList(_ddbac.Account);
 
         aOrder.InsertOrderingAccount(_ddbac.Account);
@@ -616,7 +614,6 @@ public class HbciBanking : BaseBanking
         {
             foreach (AcctStatementList.Response response in aOrder)
             {
-
                 if (response.RequestPossible != true)
                 {
                     continue;
@@ -648,7 +645,6 @@ public class HbciBanking : BaseBanking
                         break;
                 }
 
-
                 result.Add(af);
             }
 
@@ -675,7 +671,6 @@ public class HbciBanking : BaseBanking
     /// <returns>file data</returns>
     public override bool GetOfficialAccountStatementFile(AccountStatementFile fileData, bool sendReceipt, string fileName)
     {
-
         switch (fileData.AccountStatementType)
         {
             case AccountStatementType.Mt940:
@@ -683,7 +678,7 @@ public class HbciBanking : BaseBanking
             case AccountStatementType.Pdf:
                 return GetOfficalPdf(fileData, sendReceipt, fileName);
             default:
-                throw new ArgumentOutOfRangeException("accountStatementType", fileData.AccountStatementType, null);
+                throw new ArgumentOutOfRangeException(nameof(fileData.AccountStatementType), fileData.AccountStatementType, null);
         }
     }
 
